@@ -1,0 +1,26 @@
+.logo{
+    width:100px;
+}
+
+.headNav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-left:50%;
+    margin-right:1em;
+}
+
+.navOptions{
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+.navOptions:hover{
+    text-decoration: underline;
+}
+
+hr{
+    border:none;
+    height: 1px;
+    background:rgb(0, 0, 0);
+}

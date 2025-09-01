@@ -1,0 +1,14 @@
+.options{
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    display:flex;
+    justify-content:space-around;
+}
+
+.headOptions{
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+}
+.Options:hover{
+    text-decoration: underline;
+}

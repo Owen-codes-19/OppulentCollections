@@ -1,0 +1,145 @@
+.optionsImages{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    margin:35px;
+}
+
+.optionsImages img{
+    height:80%;
+    width:550px;
+}
+
+#optionsImages a{
+    display:block;
+    overflow:hidden;
+    position:relative;
+    text-decoration:none;
+    height:500px;
+}
+
+
+#bath{
+    height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#bath:hover{
+    box-shadow:-5px -5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+#bath img, #kitchen img, #bedroom img, #livingRoom img{
+    object-fit:cover;
+}
+
+#bedroom{
+    height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#bedroom:hover{
+    box-shadow:-5px -5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+
+#kitchen{
+    height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#kitchen:hover{
+    box-shadow:-5px -5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+
+#livingRoom{
+    height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#storage{
+     height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#entryway{
+     height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#outdoors{
+     height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#deco{
+     height:600px;
+    margin-top:20px;
+    text-decoration:none;
+    color:black;
+    box-shadow:5px 5px 10px;
+    padding:10px;
+}
+
+#livingRoom:hover{
+    box-shadow:-5px 5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+#storage:hover{
+    box-shadow:-5px 5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+#entryway:hover{
+    box-shadow:-5px 5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+#outdoors:hover{
+    box-shadow:-5px 5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+#deco:hover{
+    box-shadow:-5px 5px 10px;
+    transition:0.5s ease-in-out;
+}
+
+.optionsImages button{
+    color:white;
+    background-color: black;
+    cursor:pointer;
+    padding:10px;
+}
