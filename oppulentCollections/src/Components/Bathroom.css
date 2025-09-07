@@ -1,0 +1,139 @@
+/* Section container */
+.bathroomSection {
+  padding: 60px 40px;
+  text-align: center;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Section title (optional if you add one later) */
+.bathroomTitle {
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: 600;
+  position: relative;
+}
+.bathroomTitle::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: var(--accent);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+/* Filter bar */
+.filterBar {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.filterBar label {
+  font-weight: 500;
+  font-size: 16px;
+}
+.filterBar select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: border 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+body.dark-mode .filterBar select {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+  border: 1px solid #444;
+}
+
+/* Grid */
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  animation: fadeInGrid 1s ease-in;
+}
+
+/* Card */
+.product-card {
+  position: relative;
+  background-color: inherit;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.8s ease forwards;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Name */
+.product-card h2 {
+  margin: 16px 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Price */
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+/* Details button */
+.details-button {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.3s ease;
+}
+.details-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+.details-button:active {
+  transform: translateY(0);
+  opacity: 0.9;
+}
+
+/* Keyframes (matching your motion feel) */
+@keyframes fadeInGrid {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

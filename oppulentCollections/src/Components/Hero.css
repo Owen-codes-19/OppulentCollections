@@ -1,6 +1,47 @@
-.hero{
-    height:500px;
-    width:100%;
-    object-fit:cover;
-    margin-top:10px;
+/* Hero Image Styling */
+.hero {
+  width: 100%;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  object-fit: cover;
+  height: 100%;
+  max-height: 70vh;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: fadeInBanner 1.2s ease-out;
+}
+.hero-text {
+    position: absolute;
+    bottom: 25rem;
+    left: 15rem;
+    font-size: 3rem;
+    font-weight: bolder;
+    color: white;
+}
+.brief-info {
+    position: absolute;
+    bottom: 25rem;
+    left: 15rem;
+    font-size: 1.5rem;
+    color: white;
+}
+
+/* Entrance Animation */
+@keyframes fadeInBanner {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .hero {
+    max-height: 400px;
+    border-radius: 8px;
+  }
 }

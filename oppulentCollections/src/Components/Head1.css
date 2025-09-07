@@ -1,14 +1,74 @@
-.options{
-    color:rgb(0, 0, 0);
-    text-decoration:none;
-    display:flex;
-    justify-content:space-around;
+/* Container for category navigation */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 40px;
+  background-color: #fffaf3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  animation: fadeInCategories 1s ease-in;
 }
 
-.headOptions{
-    color:rgb(0, 0, 0);
-    text-decoration: none;
+/* Individual category links */
+.headOptions {
+  text-decoration: none;
+  font-size: 16px;
+  color: #2e2e2e;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
 }
-.Options:hover{
-    text-decoration: underline;
+
+/* Hover effect with underline and color change */
+.headOptions:hover {
+  color: #d4af37;
+  background-color: #fdf6e3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Optional underline animation */
+.headOptions::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #d4af37;
+  transition: width 0.3s ease;
+}
+
+.headOptions:hover::after {
+  width: 100%;
+}
+
+/* Entrance animation */
+@keyframes fadeInCategories {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .options {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .headOptions {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
 }

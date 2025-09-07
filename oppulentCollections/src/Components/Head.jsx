@@ -1,4 +1,7 @@
 import './Head.css'
+import { FaShoppingCart } from 'react-icons/fa';
+
+// Then use:
 
 function Head(){
     return(
@@ -8,7 +11,9 @@ function Head(){
                 <a href="#home" className="navOptions">Home</a>
                 <a href="" className="navOptions">About Us</a>
                 <a href="" className="navOptions">Contact Us</a>
-                <a href="" className="navOptions"> <faShoppingCart /> Cart </a>
+              
+<a href="" className="navOptions"><FaShoppingCart /> Cart</a>
+
             </nav>
             <hr />
         </>
